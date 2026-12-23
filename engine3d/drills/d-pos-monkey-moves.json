@@ -1,0 +1,647 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    23.5,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    23.5,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    2.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12,
+    12.5
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    18.5,
+    3.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22,
+    10.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    10.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.5,
+    3.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    11,
+    10.5
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    4,
+    10.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    18.5,
+    7.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7.5,
+    7.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.66,
+   3.81
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7.5,
+      3.63
+     ]
+    },
+    {
+     "t": 4.17,
+     "at": [
+      7.5,
+      3.63
+     ]
+    },
+    {
+     "t": 5.01,
+     "at": [
+      7,
+      4.13
+     ]
+    },
+    {
+     "t": 10.08,
+     "at": [
+      7,
+      4.13
+     ]
+    },
+    {
+     "t": 11.14,
+     "at": [
+      8,
+      3.63
+     ]
+    },
+    {
+     "t": 15.13,
+     "at": [
+      8,
+      3.63
+     ]
+    },
+    {
+     "t": 16.14,
+     "at": [
+      7,
+      3.73
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      7,
+      3.73
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.78
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.2,
+    8.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.5,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.3,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.7
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.32,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.72
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.2,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.36,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    19.8,
+    6.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 7.46,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.6,
+    7.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.46,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.2,
+    7.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.61,
+   "type": "collect",
+   "player": "d1"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.96,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.99,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    17.8,
+    3.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.13,
+    5.81
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.08,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    3.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.56,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.96,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8.5,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.21,
+   "type": "pass",
+   "from": "d1",
+   "to": "a2",
+   "flight": 0.72
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.09,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    4,
+    9.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.4,
+    7.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.24,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.73
+  },
+  {
+   "t": 14.34,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.5,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.13,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    3.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.26,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17.6,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.29,
+   "type": "pass",
+   "from": "a3",
+   "to": "d1",
+   "flight": 0.73
+  },
+  {
+   "t": 16.38,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    18.6,
+    6.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     18.75,
+     7.5
+    ],
+    "w": 9.5,
+    "h": 10,
+    "color": "technical"
+   },
+   {
+    "at": [
+     7.25,
+     7.5
+    ],
+    "w": 9.5,
+    "h": 10,
+    "color": "tactical"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every monkey wants out, so they chase really hard.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Keep it moving round the outside and make the monkey run.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "The monkey has nicked it, so swap places nice and quickly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Off it goes again, with a brand new monkey doing the chasing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, only two touches each. Too hard, the monkey has to walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.16
+}

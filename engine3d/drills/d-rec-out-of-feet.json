@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "pole",
+   "at": [
+    11.6,
+    9
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    8.4,
+    9
+   ],
+   "yaw": 0
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    19
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    10,
+    4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   18.65
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1
+  },
+  {
+   "t": 2.37,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.07,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.47,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.87
+  },
+  {
+   "t": 6.51,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    9.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.66,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1
+  },
+  {
+   "t": 8.79,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.53,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.84,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.87
+  },
+  {
+   "t": 12.88,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.4,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.88,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.03,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.12
+  },
+  {
+   "t": 15.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.02,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    7,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.42,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.87
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A ball stuck under your feet can't be passed to anybody.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Push it out in front of the pole, then pass it straight back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Back in the middle, and this time take it the other way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Swap over, and the next one gets a go at it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, call the side late. Too hard, pass it softer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.12
+}

@@ -1,0 +1,343 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.5,
+    7
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    14.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14,
+    16.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    9.5,
+    10.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.37,
+   5.82
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      15.4
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14.8,
+      16.5
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.5,
+      11.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.5,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.7,
+    15
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    15.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    12
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.39,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    12.2,
+    9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.69,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    8.8
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 4.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.45,
+   "type": "collect",
+   "player": "a5"
+  },
+  {
+   "t": 7.09,
+   "type": "dribble",
+   "player": "a5",
+   "to": [
+    15,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.95,
+    6.65
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.66,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    5
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 11.14,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.43,
+    15.15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.99,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    14.5,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.25,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    16
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.42,
+    16.17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.41,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    11,
+    14
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 16.42,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.42,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.67,
+   "type": "dribble",
+   "player": "a4",
+   "to": [
+    6,
+    11.5
+   ],
+   "gait": "run",
+   "newBall": true
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Finding a new ball fast wakes up your eyes and legs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "That's the call, so stop it dead and sprint off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.5,
+   "text": "Grab somebody else's ball before they're all taken.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "New ball, little touches, and look for space again.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, take one ball away. Too hard, jog across instead.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.32
+}

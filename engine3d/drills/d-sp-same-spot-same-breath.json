@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -15.5,
+  -65,
+  39.5,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.7,
+    15.3
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15,
+    4
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12,
+    4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    24.8
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12,
+   16.55
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    12.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.33,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    24.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    13,
+    24.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.82,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    12,
+    26
+   ],
+   "deadBall": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.2,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.74,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11.5,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.5,
+    15
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     12,
+     4.1
+    ],
+    "w": 14,
+    "h": 4.2,
+    "color": "technical",
+    "label": "Queue"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Penalties feel smaller when you do them the same way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Put it down, walk back four steps and get comfy.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Big slow breath now, and keep your corner a secret.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Same corner as always, and let the keeper guess.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18,
+   "text": "Too easy, let the queue make some noise. Too hard, take the keeper out.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.04
+}

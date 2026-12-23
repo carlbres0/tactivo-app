@@ -1,0 +1,503 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    15.5,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    11.8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.5,
+    11.8
+   ]
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15.5,
+    13.1
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.5,
+    5.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11,
+    5.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.5,
+    5.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   15.5,
+   6.15
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 2.6,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 4.05,
+     "at": [
+      11,
+      7.51
+     ]
+    },
+    {
+     "t": 4.3,
+     "at": [
+      11,
+      7.51
+     ]
+    },
+    {
+     "t": 5.75,
+     "at": [
+      11,
+      5.91
+     ]
+    },
+    {
+     "t": 26,
+     "at": [
+      11,
+      5.91
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 3.4,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 4.85,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 7.12,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 8.52,
+     "at": [
+      5.2,
+      6.71
+     ]
+    },
+    {
+     "t": 8.77,
+     "at": [
+      5.2,
+      6.71
+     ]
+    },
+    {
+     "t": 10.17,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 10.73,
+     "at": [
+      6.5,
+      7.51
+     ]
+    },
+    {
+     "t": 12.21,
+     "at": [
+      5.2,
+      6.51
+     ]
+    },
+    {
+     "t": 12.46,
+     "at": [
+      5.2,
+      6.51
+     ]
+    },
+    {
+     "t": 14.5,
+     "at": [
+      7.6,
+      7.11
+     ]
+    },
+    {
+     "t": 14.75,
+     "at": [
+      7.6,
+      7.11
+     ]
+    },
+    {
+     "t": 16.66,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 16.91,
+     "at": [
+      5.4,
+      7.71
+     ]
+    },
+    {
+     "t": 18.7,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 20.21,
+     "at": [
+      6.5,
+      5.91
+     ]
+    },
+    {
+     "t": 21.58,
+     "at": [
+      5.4,
+      6.91
+     ]
+    },
+    {
+     "t": 21.83,
+     "at": [
+      5.4,
+      6.91
+     ]
+    },
+    {
+     "t": 22.96,
+     "at": [
+      6.5,
+      7.11
+     ]
+    },
+    {
+     "t": 26,
+     "at": [
+      6.5,
+      7.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.02,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 0.46,
+   "style": "throw"
+  },
+  {
+   "t": 7.12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.77,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.73,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.17,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    13.1
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.28,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 0.87,
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.75,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    7.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.91,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    5.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.1,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 0.46,
+   "style": "throw"
+  },
+  {
+   "t": 18.2,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.8,
+    7.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.11,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.5,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.21,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.4,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 21.83,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 22.25,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6.5,
+    13.1
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 26,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Catching is easy once your feet have arrived before the ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Catch it clean, send it back and get moving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "Get there early, then stop your feet before the throw.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.25,
+   "text": "Send that one back too, and be still again at the last cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 26,
+   "text": "Too easy, call the cones in any order. Too hard, walk between them.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.5
+}

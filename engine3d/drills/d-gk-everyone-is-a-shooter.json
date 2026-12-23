@@ -1,0 +1,450 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    24
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    19.6,
+    22.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    6.5,
+    21.5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 2,
+   "start": [
+    18,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 5,
+   "start": [
+    18,
+    5.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 1,
+   "start": [
+    29.5,
+    15.6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    31.4,
+    12
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    5.5,
+    6.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   29.21,
+   15.79
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a1",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18,
+      9.19
+     ]
+    },
+    {
+     "t": 9.5,
+     "at": [
+      18,
+      9.19
+     ]
+    },
+    {
+     "t": 11.24,
+     "at": [
+      18.6,
+      11.79
+     ]
+    },
+    {
+     "t": 13.15,
+     "at": [
+      18.6,
+      11.79
+     ]
+    },
+    {
+     "t": 16.87,
+     "at": [
+      14,
+      6.19
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      14,
+      6.19
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6,
+      10.19
+     ]
+    },
+    {
+     "t": 6.16,
+     "at": [
+      6,
+      10.19
+     ]
+    },
+    {
+     "t": 7.49,
+     "at": [
+      7,
+      11.19
+     ]
+    },
+    {
+     "t": 13.15,
+     "at": [
+      7,
+      11.19
+     ]
+    },
+    {
+     "t": 14.95,
+     "at": [
+      9,
+      13.19
+     ]
+    },
+    {
+     "t": 16.03,
+     "at": [
+      9,
+      13.19
+     ]
+    },
+    {
+     "t": 18.77,
+     "at": [
+      14.6,
+      17.19
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      14.6,
+      17.19
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a3",
+   "to": "gk",
+   "flight": 1.19
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.4,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    31,
+    13.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.06,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 1.49,
+   "style": "roll"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    7,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.16,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    6,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.5,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    18.6,
+    11.6
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 10.21,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18.2,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.54,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    18,
+    24
+   ],
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     11,
+     18
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 13.15,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.29,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.29,
+   "type": "collect",
+   "player": "gk2"
+  },
+  {
+   "t": 16.03,
+   "type": "dribble",
+   "player": "a5",
+   "to": [
+    14.6,
+    17
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 16.64,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    6,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.05,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    17,
+    20.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.77,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    6.4,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.77,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.07,
+   "type": "shoot",
+   "player": "a5",
+   "at": [
+    18,
+    24
+   ],
+   "outcome": "save"
+  }
+ ],
+ "duration": 25,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every keeper deserves a night where the whole team works for them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Wide lane first, so claim that low ball nice and early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "Call the middle one, and get set before they strike it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.75,
+   "text": "Now you're one against one, so come out and make yourself big.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25,
+   "text": "Too easy, call lanes in any order. Too hard, shoot from further out.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.4
+}

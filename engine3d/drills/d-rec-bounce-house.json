@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 20
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    15,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    10,
+    16.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   5.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      15,
+      6.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      15,
+      6.1
+     ]
+    },
+    {
+     "t": 3.53,
+     "at": [
+      14.2,
+      9.5
+     ]
+    },
+    {
+     "t": 10.38,
+     "at": [
+      14.2,
+      9.5
+     ]
+    },
+    {
+     "t": 12.46,
+     "at": [
+      14.37,
+      11.35
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      14.37,
+      11.35
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      6.1
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5,
+      6.1
+     ]
+    },
+    {
+     "t": 3.53,
+     "at": [
+      5.8,
+      9.5
+     ]
+    },
+    {
+     "t": 7.58,
+     "at": [
+      5.8,
+      9.5
+     ]
+    },
+    {
+     "t": 9.36,
+     "at": [
+      5.2,
+      7.5
+     ]
+    },
+    {
+     "t": 15.52,
+     "at": [
+      5.2,
+      7.5
+     ]
+    },
+    {
+     "t": 18.23,
+     "at": [
+      5.57,
+      11.35
+     ]
+    },
+    {
+     "t": 19,
+     "at": [
+      5.57,
+      11.35
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    15.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.2,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    10,
+    10
+   ],
+   "flight": 0.42,
+   "flightStyle": "ground",
+   "style": "throw"
+  },
+  {
+   "t": 1.89,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.27,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.31,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    14.4,
+    11.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 7.32,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    11.4,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.58,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.38,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8.6,
+    15.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.46,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    5.6,
+    11.6
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "newBall": true,
+   "style": "throw"
+  },
+  {
+   "t": 14.97,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10,
+    16.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.53,
+   "type": "collect",
+   "player": "a3"
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Monsters get very grumpy when a bouncy ball gets trapped first go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Up it goes, one big bounce, then squash it with your sole.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Next friend's turn, and that monster is already counting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Last one up. Chase it, foot softly on top and freeze.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, count to two. Too hard, let it bounce a few times.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.21
+}

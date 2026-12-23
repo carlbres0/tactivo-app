@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23,
+    11
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    13
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    22.5,
+    18.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    13,
+    19
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    25.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   14.31,
+   6.17
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.24,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.14
+  },
+  {
+   "t": 1.34,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    22.4,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.09,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14.5,
+    18.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.55,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.25,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    20.6,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.34,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.2,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.34,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.5,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.68,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    23.2,
+    19.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.58,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.2,
+    17.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.5,
+    20.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.63,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    22
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.07,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.77
+  },
+  {
+   "t": 8.17,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.4,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.24,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    12,
+    26
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 10.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     22,
+     17
+    ],
+    "w": 8,
+    "h": 14,
+    "color": "technical",
+    "label": "1 v 1"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "One defender and lots of grass is a winger's dream.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "The ball arrives out wide with only the full-back in front of you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4,
+   "text": "Sell them the inside, then push it outside and go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Cross before your six seconds are up, low to the striker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Too easy, send a second defender to chase. Too hard, start the full-back further off.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.28
+}

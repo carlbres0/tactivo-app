@@ -1,0 +1,178 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 20
+ },
+ "equipment": [],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    8,
+    7.5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    8,
+    12.5
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    4.4,
+    8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   7.85
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 3.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.07,
+   "type": "pass",
+   "from": "gk2",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "roll"
+  },
+  {
+   "t": 9.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.94,
+   "type": "pass",
+   "from": "gk",
+   "to": "gk2",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 14.86,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17.09,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.81,
+   "type": "pass",
+   "from": "gk2",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  }
+ ],
+ "duration": 25,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shouting mine out loud is half of catching a high ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Throw it up nice and gently, and your mate shouts mine.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "Get under it, hang on to it, then roll it back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "That's two clean catches, so step back and swap who throws.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25,
+   "text": "Too easy, throw it to one side. Too hard, stand closer and throw it lower.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.63
+}

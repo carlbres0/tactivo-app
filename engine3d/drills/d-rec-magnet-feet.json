@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 17
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13.4,
+    8.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9,
+    11.2
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.6,
+    8.8
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.6,
+    4.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.26,
+   5.04
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.7,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.63,
+   "style": "roll"
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.6,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    11.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.23,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.38,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.5
+  },
+  {
+   "t": 5.05,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    10.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    3.8,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.23,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.2,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.73,
+   "style": "roll"
+  },
+  {
+   "t": 6.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.4,
+    8.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.32,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.6,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.48,
+   "type": "pass",
+   "from": "a3",
+   "to": "a1",
+   "flight": 0.58
+  },
+  {
+   "t": 10.23,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.3,
+    8.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.23,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.33,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 0.63,
+   "style": "roll"
+  },
+  {
+   "t": 11.49,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.14,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    11.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.56,
+   "type": "pass",
+   "from": "a4",
+   "to": "a1",
+   "flight": 0.5
+  }
+ ],
+ "duration": 16.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Magnets never let go, and neither will your feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Sole first, so pop your foot on top and hold it still.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Inside next, so turn your foot out and let the ball snuggle in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Outside now, so catch it with the little toe side and send it home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Too easy, shout the foot part late. Too hard, shout it before the roll.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.69
+}

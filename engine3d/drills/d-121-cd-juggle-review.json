@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28.3,
+  "length": 28.3
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.31,
+    8.48
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    16.31,
+    21.71
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.66,
+   8.48
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    15.5,
+    21.98
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17.93,
+    8.48
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.52,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.04,
+    7.94
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    16.31,
+    21.71
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.37,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 1.15,
+   "flightStyle": "clipped",
+   "loft": 1.62
+  },
+  {
+   "t": 6.49,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.24,
+    13.61
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.08,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 1.14,
+   "flightStyle": "clipped",
+   "loft": 1.59
+  },
+  {
+   "t": 9.93,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    4.97,
+    16.58
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The review is the product. The juggling keeps hands and eyes busy enough for honesty.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Relaxed juggling together, any surface, catches allowed.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Between records you ask. What worked today, what was hard, what next week.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.25,
+   "text": "Their answers write next session's first drill. End on a caught ball and a handshake.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "If they're older, they set one measurable target out loud. If they're little, keep the questions tiny.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.28
+}

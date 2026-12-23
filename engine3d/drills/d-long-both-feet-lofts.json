@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 32
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    17,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    26
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.78,
+   5.27
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.2,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.5,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.63,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.74,
+   "flightStyle": "clipped",
+   "loft": 3.71
+  },
+  {
+   "t": 5.24,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    8.5,
+    25.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.67,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.76,
+   "flightStyle": "clipped",
+   "loft": 3.8
+  },
+  {
+   "t": 8.59,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17.5,
+    26
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.3,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.08,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.5,
+    5.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.03,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.9,
+   "flightStyle": "clipped",
+   "loft": 4
+  },
+  {
+   "t": 15.8,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    17,
+    25
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.15,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.81,
+   "flightStyle": "clipped",
+   "loft": 4
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     17,
+     6
+    ],
+    "w": 8,
+    "h": 7,
+    "color": "technical",
+    "label": "Big"
+   },
+   {
+    "at": [
+     6.5,
+     6
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "tactical",
+    "label": "Small"
+   },
+   {
+    "at": [
+     7,
+     26
+    ],
+    "w": 8,
+    "h": 7,
+    "color": "physical",
+    "label": "Big"
+   },
+   {
+    "at": [
+     17.5,
+     26
+    ],
+    "w": 5,
+    "h": 5,
+    "color": "social",
+    "label": "Small"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Your weaker foot only gets braver if you give it real work.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Stronger foot first, and lift it all the way into their square.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Take it down, then send it back with your weaker foot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Smaller square now, so it's got to be spot on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, weaker foot only in the small one. Too hard, allow a bounce.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 20.6
+}

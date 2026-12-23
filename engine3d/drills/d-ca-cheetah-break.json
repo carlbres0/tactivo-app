@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    24
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    18.5,
+    6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    4
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    14
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   18.17,
+   5.88
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    9
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.65,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.54
+  },
+  {
+   "t": 3.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.16,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.6,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.46,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.71
+  },
+  {
+   "t": 7.48,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.23,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.71,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11,
+    24
+   ]
+  }
+ ],
+ "duration": 12,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     11,
+     4
+    ],
+    "w": 8,
+    "h": 4,
+    "color": "technical",
+    "label": "Watering hole"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Cheetahs are quick, but the clever ones share their dinner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Here comes the ball, so off you go, cheetahs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The gazelle's coming at you, where's your friend?",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Pass it over, and pop it in the goal.",
+   "hold": 2.47,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Too easy, move the gazelle closer. Too hard, the gazelle can only walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.54
+}

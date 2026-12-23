@@ -1,0 +1,543 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 22
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    4.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.6,
+    3.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.4,
+    3.2
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    13.2,
+    9
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "coach",
+   "number": 2,
+   "start": [
+    4.8,
+    11.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9,
+   4.55
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.6,
+      3.28
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11.6,
+      3.28
+     ]
+    },
+    {
+     "t": 2.8,
+     "at": [
+      10,
+      5.09
+     ]
+    },
+    {
+     "t": 11.35,
+     "at": [
+      10,
+      5.09
+     ]
+    },
+    {
+     "t": 12.66,
+     "at": [
+      10,
+      6.49
+     ]
+    },
+    {
+     "t": 16.43,
+     "at": [
+      10,
+      6.49
+     ]
+    },
+    {
+     "t": 18.18,
+     "at": [
+      9,
+      8.98
+     ]
+    },
+    {
+     "t": 18.48,
+     "at": [
+      9,
+      8.98
+     ]
+    },
+    {
+     "t": 19.79,
+     "at": [
+      7.5,
+      10.48
+     ]
+    },
+    {
+     "t": 19.8,
+     "at": [
+      7.5,
+      10.48
+     ]
+    },
+    {
+     "t": 21.11,
+     "at": [
+      9,
+      11.99
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      9,
+      11.99
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.4,
+      3.28
+     ]
+    },
+    {
+     "t": 11.35,
+     "at": [
+      6.4,
+      3.28
+     ]
+    },
+    {
+     "t": 12.86,
+     "at": [
+      7.6,
+      4.48
+     ]
+    },
+    {
+     "t": 18.18,
+     "at": [
+      7.6,
+      4.48
+     ]
+    },
+    {
+     "t": 19.98,
+     "at": [
+      9,
+      6.08
+     ]
+    },
+    {
+     "t": 22.5,
+     "at": [
+      9,
+      6.08
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.2,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    8.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.2,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.8,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.12,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.5,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    11.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.57,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.5,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.7,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    8.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.83,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.5,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.95,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.35,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.2,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.35,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.6,
+    4.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.64,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.86,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.4,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.34,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.4,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.43,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    8.9
+   ],
+   "gait": "jog",
+   "newBall": true
+  },
+  {
+   "t": 16.45,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.2,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.45,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.8,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.18,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.48,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.5,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.69,
+   "type": "move",
+   "player": "n2",
+   "to": [
+    4.8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.83,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.2,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 19.8,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    11.9
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     9,
+     10.4
+    ],
+    "w": 6,
+    "h": 4.8,
+    "color": "technical",
+    "label": "Car wash"
+   },
+   {
+    "at": [
+     9,
+     17.2
+    ],
+    "w": 9,
+    "h": 5.2,
+    "color": "tactical",
+    "label": "Garage"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every little driver loves taking a muddy ball for a scrub.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "In you go, and spin all the way round in the bubbles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Wiggle out to dry off, then park it dead still.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.5,
+   "text": "Next car in, while the clean one sits and shines.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, spin both ways. Too hard, drive straight through.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.78
+}

@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10.03,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    4.66,
+    3.59
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.66,
+    5.04
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.66,
+    6.49
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.66,
+    7.94
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    4.9,
+    16
+   ],
+   "width": 1.93,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    3.98,
+    2.63
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.26,
+   2.84
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.66,
+    3.59
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.46,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.66,
+    5.04
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.63,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.66,
+    6.49
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.75,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.66,
+    7.94
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.74,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.56,
+    11.32
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.53,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.97,
+    11.32
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     4.66,
+     11.32
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 8.84,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 10.29,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.97,
+    11.32
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     4.66,
+     11.32
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 11.6,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 13.05,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    6.97,
+    11.32
+   ],
+   "flight": 0.4,
+   "flightStyle": "ground",
+   "deflect": {
+    "to": [
+     4.66,
+     11.32
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 14.36,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 15.06,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    3.79,
+    13.49
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.94,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    4.9,
+    16
+   ]
+  }
+ ],
+ "duration": 19,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     7.27,
+     11.56
+    ],
+    "w": 0.39,
+    "h": 3.86,
+    "color": "technical",
+    "label": "WALL"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The match when there is no match. The scoreboard is the last total.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7,
+   "text": "One timed circuit. Slalom the cones, five wall exchanges, finish into the chosen corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "A missed corner or a skipped cone adds three seconds.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.75,
+   "text": "Three rounds with full rest. The total time is the score to beat.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Too easy, weaker foot only at the wall. Too hard, an untimed first round to learn the course.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ]
+}

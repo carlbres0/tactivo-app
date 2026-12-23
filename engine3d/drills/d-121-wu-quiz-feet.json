@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 10,
+  "length": 10
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    4.3,
+    4.1
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    5.93,
+    6.3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.65,
+   4.07
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.47,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.22,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.47,
+    5.07
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.03,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    5.07
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.84,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    4.4,
+    4
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 6,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Divided attention is match reality. This is chatting while the world presses you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 1.5,
+   "text": "They do steady toe taps while you fire easy quiz questions.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3,
+   "text": "Maths, football, favourites. The feet never pause for the brain.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.5,
+   "text": "A stalled answer or stalled feet resets the streak. Best streak of the day gets written down.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Too easy, answers inside three taps and sole rolls. Too hard, pause the questions when the feet wobble.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.58
+}

@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    20.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14.5,
+    10
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.5,
+    6.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.4,
+   10.34
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      9.4,
+      7.8
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.5,
+    7.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11,
+    22
+   ],
+   "corner": "left",
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     17.5,
+     17
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.9,
+    7.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.46,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "walk",
+   "newBall": true
+  },
+  {
+   "t": 6.29,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11,
+    22
+   ],
+   "corner": "left",
+   "outcome": "save"
+  },
+  {
+   "t": 6.99,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.56,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.83,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.5,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.78,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.31,
+   "style": "roll"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Staying down after a save is how the next one goes in.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Push it away, right out wide.",
+   "hold": 1.93,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Knees under, drive up and find the next ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Set and still before they strike, then take it cleanly.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, shoot with no touch. Too hard, let them get ready.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.59
+}

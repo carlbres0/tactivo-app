@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    6.4,
+    6.6
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    8,
+    7
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    4.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    2.7
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8,
+    13.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8,
+   7.35
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "n1",
+   "flight": 0.65
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.4,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.4,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.72,
+   "type": "dribble",
+   "player": "n1",
+   "to": [
+    9.1,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.72,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    15.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.87,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    15.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.17,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.6,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.32,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.4
+  },
+  {
+   "t": 11.89,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.17,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.59,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    7.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.61,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4
+  },
+  {
+   "t": 15.46,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.4,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.33,
+   "type": "pass",
+   "from": "a2",
+   "to": "n1",
+   "flight": 0.65
+  },
+  {
+   "t": 17.18,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.39,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    2.7
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Racing is easy, but passing well while you're puffing is not.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Zip it in, then run round the back of your receiver.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Show for it as you come out, and take it in your stride.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12,
+   "text": "Drive home and give the next one a pass they can use.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, pass back first time. Too hard, jog the run.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.1
+}

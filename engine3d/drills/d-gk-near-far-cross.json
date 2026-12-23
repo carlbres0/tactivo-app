@@ -1,0 +1,364 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 36,
+  "length": 15
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    18,
+    15
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    13.6
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    4.5,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    31.5,
+    6
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.8,
+   6.17
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      31.5,
+      6.19
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      31.5,
+      6.19
+     ]
+    },
+    {
+     "t": 2.12,
+     "at": [
+      31.5,
+      7.59
+     ]
+    },
+    {
+     "t": 6.07,
+     "at": [
+      31.5,
+      7.59
+     ]
+    },
+    {
+     "t": 7.83,
+     "at": [
+      31,
+      5.59
+     ]
+    },
+    {
+     "t": 11.57,
+     "at": [
+      31,
+      5.59
+     ]
+    },
+    {
+     "t": 13.14,
+     "at": [
+      30.4,
+      7.79
+     ]
+    },
+    {
+     "t": 13.89,
+     "at": [
+      30.4,
+      7.79
+     ]
+    },
+    {
+     "t": 15.1,
+     "at": [
+      31.5,
+      7.19
+     ]
+    },
+    {
+     "t": 18.31,
+     "at": [
+      31.5,
+      7.19
+     ]
+    },
+    {
+     "t": 19.81,
+     "at": [
+      31,
+      5.59
+     ]
+    },
+    {
+     "t": 24.86,
+     "at": [
+      31,
+      5.59
+     ]
+    },
+    {
+     "t": 26.08,
+     "at": [
+      31.4,
+      6.79
+     ]
+    },
+    {
+     "t": 28.5,
+     "at": [
+      31.4,
+      6.79
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31.5,
+    7.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    14.8,
+    12.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.34,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.56,
+   "flightStyle": "lofted",
+   "loft": 3
+  },
+  {
+   "t": 6.07,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.57,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.5,
+   "style": "roll"
+  },
+  {
+   "t": 11.57,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    30.4,
+    7.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.72,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.72,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31.5,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.03,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    21,
+    12.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.93,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 1.71,
+   "flightStyle": "lofted",
+   "loft": 3.61
+  },
+  {
+   "t": 18.31,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 21.31,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 2.05,
+   "style": "roll"
+  },
+  {
+   "t": 24.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    31.4,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 25.46,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    13.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 25.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    8
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 28.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Starting central gives you an equal trip to either post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Hold the middle, watch the boot, then attack the near one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Same winger, same swing, but this one hangs over to the far post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.75,
+   "text": "Hand it back and hurry to the middle, because the other side's next.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 28.5,
+   "text": "Too easy, cross in any order. Too hard, wingers shout near or far.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 11.72
+}

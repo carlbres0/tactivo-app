@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44.45,
+  "length": 20.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2.45,
+    19
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.95,
+    19
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2.45,
+  -72,
+  57.45,
+  19
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.65,
+    19.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9.45,
+    6.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    23.75,
+    14
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    29.25,
+    14
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    34.85,
+    13.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.85,
+   18.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.45,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23.75,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.25,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    34.45,
+    14.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.18,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23.75,
+    13.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.18,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.25,
+    14.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.43,
+   "type": "pass",
+   "from": "a1",
+   "to": "a4",
+   "flight": 2.2,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.96
+  },
+  {
+   "t": 4.84,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    0.65,
+    14.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.95,
+   "type": "pass",
+   "from": "a4",
+   "to": "a2",
+   "flight": 2.2
+  },
+  {
+   "t": 8.31,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    0.45,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.31,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    34.85,
+    13.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.02,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    2.85,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.45,
+    5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23.45,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.81,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.25,
+    15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.81,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    34.85,
+    14
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.11,
+   "type": "pass",
+   "from": "a2",
+   "to": "a5",
+   "flight": 2.3,
+   "flightStyle": "lofted",
+   "loft": 6.5
+  },
+  {
+   "t": 16.58,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.45,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.73,
+   "type": "pass",
+   "from": "a5",
+   "to": "a1",
+   "flight": 2.79
+  }
+ ],
+ "duration": 22,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     23.7,
+     14.25
+    ],
+    "w": 4.5,
+    "h": 5.5,
+    "color": "technical",
+    "label": "Near"
+   },
+   {
+    "at": [
+     29.2,
+     14.25
+    ],
+    "w": 4.5,
+    "h": 5.5,
+    "color": "tactical",
+    "label": "Middle"
+   },
+   {
+    "at": [
+     34.7,
+     14.25
+    ],
+    "w": 4.5,
+    "h": 5.5,
+    "color": "physical",
+    "label": "Far"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Takers who shout a target can't pretend they meant it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Call middle, then lift it so it drops right on that catcher.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "They bring it down and send it back to whoever's up next.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.75,
+   "text": "New taker, new call, and this one has to reach the far zone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22,
+   "text": "Too easy, land it in an empty zone. Too hard, move the ball closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.2
+}

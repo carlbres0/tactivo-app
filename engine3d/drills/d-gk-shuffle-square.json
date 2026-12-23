@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    14,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    4
+   ]
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    9,
+    9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.2,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13.2,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    4.8,
+    13
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.8,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.95,
+   5.24
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "roll"
+  },
+  {
+   "t": 2,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.84,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.2,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.89,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.97,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 0.73,
+   "style": "roll"
+  },
+  {
+   "t": 7.07,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.8,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.39,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.6,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.12,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.12,
+   "type": "pass",
+   "from": "a2",
+   "to": "gk",
+   "flight": 0.87,
+   "style": "throw"
+  },
+  {
+   "t": 11.37,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.2,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.71,
+    13.29
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.8,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.94,
+   "type": "pass",
+   "from": "gk",
+   "to": "a3",
+   "flight": 0.74,
+   "style": "roll"
+  },
+  {
+   "t": 19.24,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    6.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.67,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    4.8,
+    5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 21.09,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    8.4,
+    9.6
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Balls come from everywhere in a match, so your feet have to keep turning.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Get down for the roll, then send it to the next corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.25,
+   "text": "This one's thrown, so hands up and take it early.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13,
+   "text": "Roll it on and keep turning, because the next corner's waiting.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, serve from any corner. Too hard, roll them all.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.74
+}

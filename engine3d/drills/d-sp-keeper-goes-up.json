@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 33.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    32
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -59,
+  57,
+  32
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    32.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    24.5,
+    22
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    34,
+    21.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    28,
+    4
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 5,
+   "start": [
+    33,
+    9
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 6,
+   "start": [
+    19,
+    9
+   ]
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    29.5,
+    31.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    22.2,
+    24
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    32,
+    23.6
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    30.4,
+    21.6
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    21,
+    13.5
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    24,
+    7.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   31.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    28.5,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    25,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    31,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    21,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    27.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    36,
+    27.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.35,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    28,
+    24.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.72,
+   "type": "pass",
+   "from": "a1",
+   "to": "gk",
+   "flight": 2.2,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.93
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    20.6,
+    28.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    33,
+    29
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    30.4,
+    26.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.82,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    21,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    24,
+    26
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.89,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    29.5,
+    32
+   ],
+   "outcome": "save",
+   "deflect": {
+    "to": [
+     18,
+     18
+    ],
+    "style": "ground"
+   }
+  },
+  {
+   "t": 13.46,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    26,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.28,
+   "type": "collect",
+   "player": "d4"
+  },
+  {
+   "t": 14.38,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    25,
+    18
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.38,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    34,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 14.38,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    22,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.38,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.64,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    32,
+    11
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    25,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.92,
+   "type": "pass",
+   "from": "d4",
+   "to": "d5",
+   "flight": 0.96
+  },
+  {
+   "t": 18.02,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    27.2,
+    8.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.02,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    23,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 18.02,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    35,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 18.83,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    32,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 19.75,
+   "type": "dribble",
+   "player": "d5",
+   "to": [
+    17,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    20,
+    6.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 19.85,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    17.5,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 21.08,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    32,
+    4
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 24,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Sending your keeper up is chaos, so make it organised chaos.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Your keeper attacks the corner, the extra body nobody planned for.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "It's saved and it breaks loose, so everyone turns and sprints.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 19,
+   "text": "Your two at the back slow them down until help arrives.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24,
+   "text": "Too easy, give them two forwards. Too hard, make them count to three first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.48
+}

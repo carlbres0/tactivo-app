@@ -1,0 +1,266 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    15.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.8,
+    15.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.2,
+    20.3
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4.8,
+    20.3
+   ]
+  },
+  {
+   "type": "ladder",
+   "at": [
+    6,
+    8.2
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6,
+    13.7
+   ],
+   "yaw": 0
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6,
+    5.2
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6,
+    3.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    3.6,
+    2.8
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    15.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    3.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.45,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.7,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.95,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    5.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.32,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.37,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.62,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.99,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.49,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.6,
+    3
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hamstrings like to be asked nicely before they are asked for everything.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "First go is a gentle one, so get your feet right.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Next go, lift the pace through the ladder and over the hurdles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.25,
+   "text": "Last go is everything you've got, right to the end.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, burst on a clap. Too hard, step over the hurdles.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2
+}

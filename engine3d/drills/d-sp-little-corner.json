@@ -1,0 +1,293 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    16
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    16
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    2.4,
+    15.8
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.5,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13,
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    18,
+    7.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    15
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9.5,
+    12.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14,
+    9.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.9,
+   15.3
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.5,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17.6,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    11.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.48,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.52,
+   "deadBall": true
+  },
+  {
+   "t": 2.48,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.58,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.21,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.33,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.87,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.97,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.6,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.19,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.8,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.2,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.95,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    14,
+    16
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 8.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Tiny legs can't reach the goal from the flag, and that's fine.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it along the grass to your nearest mate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now dribble in while the others dash to the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Have a shot, and if it goes in, do your silliest celebration.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Too easy, add another defender. Too hard, make the defenders walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.95
+}

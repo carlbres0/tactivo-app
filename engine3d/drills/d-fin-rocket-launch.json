@@ -1,0 +1,474 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    4.2,
+    10
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    9,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    6.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.5,
+    4.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13.8,
+    3.5
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    14,
+    13
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9,
+   6.85
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.5,
+      4.58
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11.5,
+      4.58
+     ]
+    },
+    {
+     "t": 2.39,
+     "at": [
+      10,
+      5.58
+     ]
+    },
+    {
+     "t": 3.63,
+     "at": [
+      10,
+      5.58
+     ]
+    },
+    {
+     "t": 4.96,
+     "at": [
+      9,
+      6.58
+     ]
+    },
+    {
+     "t": 7.87,
+     "at": [
+      9,
+      6.58
+     ]
+    },
+    {
+     "t": 10.3,
+     "at": [
+      9,
+      12.28
+     ]
+    },
+    {
+     "t": 15.91,
+     "at": [
+      9,
+      12.28
+     ]
+    },
+    {
+     "t": 18.01,
+     "at": [
+      5,
+      14.09
+     ]
+    },
+    {
+     "t": 18.26,
+     "at": [
+      5,
+      14.09
+     ]
+    },
+    {
+     "t": 20.27,
+     "at": [
+      3,
+      10.59
+     ]
+    },
+    {
+     "t": 20.52,
+     "at": [
+      3,
+      10.59
+     ]
+    },
+    {
+     "t": 23.43,
+     "at": [
+      6.5,
+      3.88
+     ]
+    },
+    {
+     "t": 24.5,
+     "at": [
+      6.5,
+      3.88
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      13.8,
+      3.59
+     ]
+    },
+    {
+     "t": 3.63,
+     "at": [
+      13.8,
+      3.59
+     ]
+    },
+    {
+     "t": 5.27,
+     "at": [
+      12,
+      4.08
+     ]
+    },
+    {
+     "t": 10.3,
+     "at": [
+      12,
+      4.08
+     ]
+    },
+    {
+     "t": 13.31,
+     "at": [
+      9,
+      6.58
+     ]
+    },
+    {
+     "t": 24.5,
+     "at": [
+      9,
+      6.58
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    5.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    9,
+    12.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.4,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.27,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.27,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    9,
+    20
+   ]
+  },
+  {
+   "t": 7.87,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    9,
+    12.2
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 8.02,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.3,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    13.4,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.3,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.37,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.63,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.5,
+    3.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.31,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    9,
+    20
+   ]
+  },
+  {
+   "t": 14.31,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    14,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.8,
+    3.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.06,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3,
+    10.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 20.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    3.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     9,
+     12.3
+    ],
+    "w": 4,
+    "h": 2.6,
+    "color": "technical",
+    "label": "Launch pad"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Stopping the ball dead is a superpower for tiny shooters.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Fly up to the launch pad and stop your rocket dead.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Five, four, three, two, one, blast off into the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Now zoom round the moon and head back home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, blast with the other foot. Too hard, move the pad closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.81
+}

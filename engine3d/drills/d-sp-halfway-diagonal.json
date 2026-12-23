@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 40,
+  "length": 38
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    20,
+    38
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -7.5,
+  -32,
+  47.5,
+  38
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    33,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    20
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    24,
+    24
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    21,
+    11
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    28,
+    19
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6.2,
+    24
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    21,
+    27.5
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    16,
+    26
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    18,
+    17
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    29,
+    14.4
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    20,
+    36
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   32,
+   5.5
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    22
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    24,
+    26
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    30,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23.5,
+    27.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    18.7,
+    21.3
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    26
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.85,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 2.3,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 6.5
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    25,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    29
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.95,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    16.5,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.32,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25,
+    27.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.32,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    18,
+    25
+   ],
+   "flight": 0.91,
+   "flightStyle": "ground",
+   "header": true
+  },
+  {
+   "t": 5.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    22.2,
+    30
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.2,
+   "type": "collect",
+   "player": "a4"
+  },
+  {
+   "t": 6.3,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    15,
+    23
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.3,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    15.5,
+    28
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    30
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.71,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25.5,
+    31
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.55,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    20,
+    38
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 12.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Long free kicks are won by whoever reads the second ball.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Send it right across to your big target on the far side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Head it down and inside, not back towards the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Midfielder, you've been waiting for that, so get there first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Too easy, add a defender to the fight. Too hard, throw the ball in.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.5
+}

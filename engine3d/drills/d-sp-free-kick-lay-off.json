@@ -1,0 +1,365 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 27,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13.5,
+  -65,
+  41.5,
+  26
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    7.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    7.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.5,
+    4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14.7,
+    17
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    6,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    19.6,
+    16.9
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    18,
+    17
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    16.4,
+    17.1
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    12.8,
+    17.8
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    8.5,
+    19.2
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    15.4,
+    25
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   19,
+   8
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.5,
+    10.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    9,
+    19.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.6,
+    16.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.3,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.4,
+   "deadBall": true
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    5.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.87,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.5,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.15,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13.2,
+    6.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.21,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 0.77
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    9.6,
+    16.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    19.2,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.31,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.5,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.38,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14,
+    26
+   ],
+   "firstTime": true,
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 5.48,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    9.5,
+    22.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.48,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    16,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    10,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.14,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.5,
+    19
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 10.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Move the ball a few steps and a perfect wall is suddenly wrong.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Tap it sideways and stop it dead, so the wall has to shuffle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Your teammate by the wall wanders off and takes their marker too.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Roll it back a touch and hit it hard through the hole.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.5,
+   "text": "Too easy, make the end defender stay put. Too hard, use mannequins.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.55
+}

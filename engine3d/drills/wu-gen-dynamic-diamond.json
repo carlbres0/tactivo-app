@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    21.5,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8.2,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.7,
+    12.1
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14.1,
+    15
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.05,
+    7.53
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8.63,
+    11.73
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    13.89,
+    14.02
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    20.56,
+    7.33
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.7,
+    12.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.1,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22.5,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9.2,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.68,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.5,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.81,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.2,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.7,
+    12.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.88,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.1,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.2,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.76,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22.5,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.86,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.7,
+    12.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.93,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15.1,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.7,
+    12.1
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.2,
+    7
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.81,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    22.5,
+    7
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.94,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.1,
+    15
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     4.45,
+     9.5
+    ],
+    "w": 4.5,
+    "h": 4.2,
+    "color": "technical",
+    "label": "Walk"
+   },
+   {
+    "at": [
+     8.1,
+     15.95
+    ],
+    "w": 4.6,
+    "h": 3.9,
+    "color": "tactical",
+    "label": "Jog"
+   },
+   {
+    "at": [
+     20.9,
+     13.7
+    ],
+    "w": 4.6,
+    "h": 4.2,
+    "color": "physical",
+    "label": "Run"
+   },
+   {
+    "at": [
+     14.8,
+     4.25
+    ],
+    "w": 5.6,
+    "h": 4.1,
+    "color": "social",
+    "label": "Sprint"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Cold hips and hamstrings need a few minutes before anyone goes flat out.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Walk, jog, run or sprint, it depends which side you're on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "New side, new gear, so change as you go round the cone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.75,
+   "text": "Keep the loop moving until you've had a few goes at all four.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, take a ball round with you. Too hard, run the long side instead.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.82
+}

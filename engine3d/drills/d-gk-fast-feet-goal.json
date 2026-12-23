@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 23,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "ladder",
+   "at": [
+    15,
+    18.4
+   ],
+   "yaw": -1.57
+  },
+  {
+   "type": "goal",
+   "at": [
+    9,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    6.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    18,
+    18.4
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12.88,
+   6.33
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11.6,
+    9.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.4,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.61,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.71,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.4,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.19,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    9,
+    20
+   ],
+   "corner": "right",
+   "outcome": "save"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.79,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.57,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.27,
+   "style": "roll"
+  },
+  {
+   "t": 12.66,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.6,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.93,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 15.72,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    18,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 20.1,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    6.6,
+    10.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 20.2,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    12.4,
+    18.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 21.5,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 21.8,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7.2,
+    11.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 22.9,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.2,
+    18.6
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 25.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Busy feet are what get your hands to the far side in time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Zip through the ladder, then shuffle over and freeze.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Great hands. Roll it out and race back round to the ladder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.75,
+   "text": "Round two, so make those feet even quicker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25.5,
+   "text": "Too easy, call which side to shoot. Too hard, walk the ladder first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.82
+}

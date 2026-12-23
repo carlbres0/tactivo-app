@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 26,
+  "length": 26
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    13,
+    26
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    22,
+    3.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    4,
+    3.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    13,
+    25.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    22.8,
+    15
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   22.46,
+   14.92
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      22.8,
+      15.13
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    14,
+    13
+   ],
+   "flight": 0.9,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.42,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 1.52,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    14.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.85,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.95,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.5,
+    18.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.25,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.55,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    26
+   ],
+   "corner": "left",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.65,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.19,
+   "type": "shoot",
+   "player": "n1",
+   "at": [
+    12,
+    12
+   ],
+   "flight": 1.12,
+   "flightStyle": "ground",
+   "newBall": true
+  },
+  {
+   "t": 11.19,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    22,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.92,
+   "type": "collect",
+   "player": "d2"
+  },
+  {
+   "t": 12.02,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    13.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16.97,
+   "type": "dribble",
+   "player": "d2",
+   "to": [
+    10.5,
+    17.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.07,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12.5,
+    18.5
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Whoever wants the loose ball most usually gets it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Ball's rolling and you're off, so get there first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Beat them to it, then drive at goal and have a go.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Next two up, and it's a different spot this time.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, start lying down. Too hard, give one a head start.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.55
+}

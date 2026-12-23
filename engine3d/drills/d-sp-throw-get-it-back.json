@@ -1,0 +1,229 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    3.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    17
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    4.4,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    11.5,
+    10
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   4.7,
+   6.17
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.5,
+    11.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.32,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    10,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.61,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.52,
+   "style": "throw"
+  },
+  {
+   "t": 5.28,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    10,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.19,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.8,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.93,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.65
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    12,
+    15.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.45,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.6,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.92,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.44
+  },
+  {
+   "t": 12.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.23,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    4.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.12,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    14.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.42,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.4,
+   "style": "throw"
+  }
+ ],
+ "duration": 21,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Whoever throws it in is free the moment they step on.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pop it down to your friend's feet, nice and easy to kick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Step on, take it back and zoom off up the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Swap over now, so your friend does the throwing.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 21,
+   "text": "Too easy, make them run before you throw. Too hard, stand closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.08
+}

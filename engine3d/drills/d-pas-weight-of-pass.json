@@ -1,0 +1,231 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    16,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    10
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    15
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16,
+    20
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    20
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   12.74,
+   5.23
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.4,
+    10
+   ],
+   "flight": 0.75,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.54,
+   "type": "collect",
+   "player": "a2"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13.5,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.82,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12.6,
+    15
+   ],
+   "flight": 0.75,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 6.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.76,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 9.41,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.25,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.4,
+    20
+   ],
+   "flight": 0.75,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 11.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.18,
+   "type": "collect",
+   "player": "a2"
+  }
+ ],
+ "duration": 14.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Knowing how hard to hit it wins you loads of matches.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it so it runs out of puff right on the line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Partner's on to it, and now they've got to judge the next one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "One more for the far line, not too hard and not too soft.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Too easy, use your weaker foot. Too hard, move the lines closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.85
+}

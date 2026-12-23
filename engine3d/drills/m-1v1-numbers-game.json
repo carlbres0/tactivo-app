@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 24,
+  "length": 20
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    12,
+    20
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    12,
+    3.6
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    20.5,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    20.5,
+    9
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    20.5,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    3.5,
+    6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    3.5,
+    9
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    3.5,
+    12
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    12,
+    19.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   12.3,
+   3.79
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      10.4,
+      3.6
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    12.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14.5,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.6,
+   "type": "pass",
+   "from": "n1",
+   "to": "a2",
+   "flight": 0.63,
+   "style": "roll"
+  },
+  {
+   "t": 3.63,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    19,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.33,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    15,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.43,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12.94,
+    11.77
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.43,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    5,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.13,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    16,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11.23,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.62,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    11,
+    15.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.62,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20.5,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.92,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    12,
+    20
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.95,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    10.9,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.02,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    3.5,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.36,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.6,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.36,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    3.5,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.36,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.5,
+    8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.67,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    15.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.27,
+   "type": "pass",
+   "from": "n1",
+   "to": "d1",
+   "flight": 0.58,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 15.11,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    20.5,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.11,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    9,
+    10.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9.6,
+    12.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 16.25,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7,
+    12.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17.09,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    7.4,
+    15.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.66,
+   "type": "shoot",
+   "player": "d1",
+   "at": [
+    12,
+    20
+   ],
+   "corner": "left",
+   "outcome": "save"
+  }
+ ],
+ "duration": 24.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hearing your number called gets the heart going like nothing else.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Out you both come, and the ball's rolled to one of you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Take them on, find a bit of room and have a shot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "New numbers, new ball, and now the other team gets to attack.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 24.5,
+   "text": "Too easy, call two each. Too hard, the defender counts to three first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.22
+}

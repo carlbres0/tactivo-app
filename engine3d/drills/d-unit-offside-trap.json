@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 38,
+  "length": 34
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    19,
+    34
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    30.5,
+    21
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23,
+    21
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    15,
+    21
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    7.5,
+    21
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    20,
+    9
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    26,
+    19.5
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    12,
+    19.5
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    19,
+    32.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   6.35,
+   9.98
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "d4",
+   "to": "d1",
+   "flight": 1.4
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    30,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    26,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    12,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.47,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    20,
+    12
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    30,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    22.5,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15.5,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.5,
+    16.5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.57,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    19.5,
+    28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.87,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    25,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.87,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    13,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.17,
+   "type": "pass",
+   "from": "d1",
+   "to": "gk",
+   "flight": 1.6
+  },
+  {
+   "t": 7.93,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    25,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.43,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 1.05
+  },
+  {
+   "t": 11.53,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    28,
+    21.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.53,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    11,
+    21.5
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 15.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Offside is the one tackle you can make without touching anyone.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Hold your line and watch the passer, not the runners.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Head goes down, one shout, and all four step out together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "They're stranded behind you, so that's one for the back four.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15.5,
+   "text": "Too easy, let a forward run late. Too hard, you call it for them.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.34
+}

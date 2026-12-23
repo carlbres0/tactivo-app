@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 14,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    7,
+    14
+   ],
+   "width": 6.7,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    7,
+    0
+   ],
+   "width": 6.7,
+   "facing": "n"
+  }
+ ],
+ "teams": {
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    7,
+    0.9
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "gk2",
+   "team": "gold",
+   "number": 2,
+   "start": [
+    7,
+    13.1
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    2.8,
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    2.8,
+    11
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   7.05,
+   1.25
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "gk",
+   "at": [
+    8.8,
+    13
+   ],
+   "flight": 1.53,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 1.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    2.8,
+    9.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    6,
+    1.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "collect",
+   "player": "gk2"
+  },
+  {
+   "t": 6.68,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.8,
+    4.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.28,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    7.4,
+    1.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.59,
+   "type": "shoot",
+   "player": "gk2",
+   "at": [
+    5.4,
+    1.2
+   ],
+   "flight": 1.02,
+   "flightStyle": "ground",
+   "style": "throw"
+  },
+  {
+   "t": 9.86,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    2.8,
+    3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.69,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    2.8,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 12.06,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    6.6,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.26,
+   "type": "move",
+   "player": "gk2",
+   "to": [
+    6,
+    13
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Catching is only half the fun when you can fire it straight back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll one at the far goal, and watch your rival scramble across.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.5,
+   "text": "Got it? Throw it back before they're ready for you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Keep them guessing, so mix your rolls with your throws.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, send it back within three seconds. Too hard, rolls only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.44
+}

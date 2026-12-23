@@ -1,0 +1,242 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    21
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    29.5,
+    21
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -70,
+  57,
+  21
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.4,
+    21
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    9,
+    16.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    23,
+    6
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    27,
+    4.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    31,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   1.7,
+   20.82
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25.4,
+    17.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    33.6,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.88
+  },
+  {
+   "t": 3.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.5,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.75,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.88
+  },
+  {
+   "t": 8.75,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    27,
+    4.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.42,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    23,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.72,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    31,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 14.8,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.88
+  },
+  {
+   "t": 15.4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    25.4,
+    17.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.88,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    33.6,
+    17
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 16,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    29.5,
+    10
+   ],
+   "gait": "sprint"
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "A runner who already knows the way can ignore all the shoving.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Walk it first, one near post, one penalty spot, one far post.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Jog back to the edge while the ball goes back to the taker.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.75,
+   "text": "Now at full speed, and arrive on your spots all together.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, let the short player pick a runner. Too hard, keep walking it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.03
+}

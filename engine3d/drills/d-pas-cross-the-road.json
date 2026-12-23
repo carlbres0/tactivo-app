@@ -1,0 +1,246 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 20
+ },
+ "equipment": [],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    8,
+    3.2
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11,
+    10.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5,
+    10.5
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    11,
+    15
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 6,
+   "start": [
+    5,
+    15
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.65,
+   6
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      10.57
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      15.07
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    8.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.64,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.6
+  },
+  {
+   "t": 4.41,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.98,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.6,
+   "newBall": true
+  },
+  {
+   "t": 7.75,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.06,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.6,
+   "newBall": true
+  },
+  {
+   "t": 10.83,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.23,
+   "type": "pass",
+   "from": "a6",
+   "to": "a5",
+   "flight": 0.6
+  },
+  {
+   "t": 14,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    9
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 17.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     8,
+     10
+    ],
+    "w": 4,
+    "h": 16,
+    "color": "technical",
+    "label": "Road"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Looking both ways is how you cross a road, and how you pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.75,
+   "text": "There goes the bus, so pass it across to your partner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Wait at the kerb until the bus has gone past your spot.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "Here it comes back, so let it by and send the ball home.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 17.5,
+   "text": "Too easy, bring in a second bus. Too hard, make the bus walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.86
+}

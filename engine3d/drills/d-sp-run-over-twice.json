@@ -1,0 +1,319 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 21,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    10,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -22,
+  -72,
+  42,
+  28
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13.4,
+    5.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.4,
+    5.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.4,
+    3
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    4.6,
+    16.2
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12.6,
+    16
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    11,
+    16
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    9.4,
+    16
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    7.8,
+    16
+   ]
+  },
+  {
+   "id": "d5",
+   "team": "blue",
+   "number": 5,
+   "start": [
+    16.5,
+    22.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10.4,
+    26.6
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   10,
+   7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    8,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.4,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    6.4,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.5,
+    10
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.5,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.5,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.6,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.15,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5,
+    19
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 9.08,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    10,
+    21
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 10.93,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.43,
+   "deadBall": true
+  },
+  {
+   "t": 11.03,
+   "type": "move",
+   "player": "d5",
+   "to": [
+    15,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.03,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    6,
+    18
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.76,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    10,
+    28
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 12.9,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 12.9,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16.5,
+    13
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Walls stay shut until somebody gives them a reason to move.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One goes right over it, and the wall starts to shuffle.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Then another goes the opposite way and it splits in two.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Thread it through the middle, where your runner has just spun.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, tell the wall to hold still. Too hard, use mannequins.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.6
+}

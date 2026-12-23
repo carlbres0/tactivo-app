@@ -1,0 +1,695 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 24
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    16.4,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12,
+    3.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    4.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    11,
+    19.2
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    5.6,
+    19.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.4,
+   4.35
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12,
+      3.91
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      12,
+      3.91
+     ]
+    },
+    {
+     "t": 2.65,
+     "at": [
+      13.5,
+      5.51
+     ]
+    },
+    {
+     "t": 3.17,
+     "at": [
+      13.5,
+      5.51
+     ]
+    },
+    {
+     "t": 7.04,
+     "at": [
+      8.5,
+      4.11
+     ]
+    },
+    {
+     "t": 10.33,
+     "at": [
+      8.5,
+      4.11
+     ]
+    },
+    {
+     "t": 12.53,
+     "at": [
+      11,
+      6.91
+     ]
+    },
+    {
+     "t": 16.12,
+     "at": [
+      11,
+      6.91
+     ]
+    },
+    {
+     "t": 23.38,
+     "at": [
+      11,
+      17.11
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      11,
+      17.11
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5,
+      4.51
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5,
+      4.51
+     ]
+    },
+    {
+     "t": 2.97,
+     "at": [
+      5.6,
+      7.11
+     ]
+    },
+    {
+     "t": 3.22,
+     "at": [
+      5.6,
+      7.11
+     ]
+    },
+    {
+     "t": 10.35,
+     "at": [
+      5.6,
+      17.11
+     ]
+    },
+    {
+     "t": 10.6,
+     "at": [
+      5.6,
+      17.11
+     ]
+    },
+    {
+     "t": 12.65,
+     "at": [
+      4,
+      20.11
+     ]
+    },
+    {
+     "t": 16.12,
+     "at": [
+      4,
+      20.11
+     ]
+    },
+    {
+     "t": 19.53,
+     "at": [
+      8.5,
+      20.11
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      8.5,
+      20.11
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      19.31
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      11,
+      19.31
+     ]
+    },
+    {
+     "t": 2.79,
+     "at": [
+      11,
+      16.91
+     ]
+    },
+    {
+     "t": 3.17,
+     "at": [
+      11,
+      16.91
+     ]
+    },
+    {
+     "t": 10.16,
+     "at": [
+      11,
+      7.11
+     ]
+    },
+    {
+     "t": 10.41,
+     "at": [
+      11,
+      7.11
+     ]
+    },
+    {
+     "t": 12.83,
+     "at": [
+      14.5,
+      4.71
+     ]
+    },
+    {
+     "t": 16.12,
+     "at": [
+      14.5,
+      4.71
+     ]
+    },
+    {
+     "t": 17.64,
+     "at": [
+      13,
+      3.91
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      13,
+      3.91
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a5",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.6,
+      19.91
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      5.6,
+      19.91
+     ]
+    },
+    {
+     "t": 3.2,
+     "at": [
+      8.5,
+      19.11
+     ]
+    },
+    {
+     "t": 3.45,
+     "at": [
+      8.5,
+      19.11
+     ]
+    },
+    {
+     "t": 7.13,
+     "at": [
+      15.5,
+      20.51
+     ]
+    },
+    {
+     "t": 10.33,
+     "at": [
+      15.5,
+      20.51
+     ]
+    },
+    {
+     "t": 12.22,
+     "at": [
+      18.2,
+      19.11
+     ]
+    },
+    {
+     "t": 12.47,
+     "at": [
+      18.2,
+      19.11
+     ]
+    },
+    {
+     "t": 14.22,
+     "at": [
+      16.4,
+      17.11
+     ]
+    },
+    {
+     "t": 16.12,
+     "at": [
+      16.4,
+      17.11
+     ]
+    },
+    {
+     "t": 23.25,
+     "at": [
+      16.4,
+      7.11
+     ]
+    },
+    {
+     "t": 25,
+     "at": [
+      16.4,
+      7.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.5,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    8.5,
+    19
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.4,
+    7.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.17,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    11,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.5,
+    4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.22,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.45,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    15.5,
+    20.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.47,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.4,
+    16.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 10.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    6.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.33,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    18.2,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.41,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14.5,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4,
+    20
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.62,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    12,
+    18.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.47,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16.4,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.99,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.12,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11,
+    17
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.12,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    16.4,
+    7
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.12,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    8.5,
+    20
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.12,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    13,
+    3.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.42,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.6,
+    7
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 25,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     11,
+     5
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "technical",
+    "label": "Island"
+   },
+   {
+    "at": [
+     11,
+     19
+    ],
+    "w": 16,
+    "h": 5,
+    "color": "tactical",
+    "label": "Island"
+   },
+   {
+    "at": [
+     16.4,
+     12
+    ],
+    "w": 2.2,
+    "h": 9,
+    "color": "physical",
+    "label": "Bridge"
+   },
+   {
+    "at": [
+     11,
+     12
+    ],
+    "w": 2.2,
+    "h": 9,
+    "color": "social",
+    "label": "Bridge"
+   },
+   {
+    "at": [
+     5.6,
+     12
+    ],
+    "w": 2.2,
+    "h": 9,
+    "color": "technical",
+    "label": "Bridge"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Hot lava is the best way to teach a careful little touch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "Roll it over the bridge with the bottom of your foot, nice and slow.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "Safe on the island, so tap it about and turn it round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Now find an empty bridge and creep all the way back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25,
+   "text": "Too easy, shout freeze halfway over. Too hard, make the bridges much wider.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.21
+}

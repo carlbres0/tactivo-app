@@ -1,0 +1,427 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    14,
+    5.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    5.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.5,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.5,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    14,
+    16.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16.5,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    16.5,
+    8
+   ]
+  }
+ ],
+ "teams": {
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    3.2
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    3.2,
+    11
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    11,
+    18.8
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    18.8,
+    11
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    9
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12,
+    14
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   11.11,
+   3.53
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.2,
+      11.11
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11,
+      18.91
+     ]
+    }
+   ]
+  },
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.8,
+      11.11
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.8,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.35,
+   "type": "pass",
+   "from": "d1",
+   "to": "a1",
+   "flight": 0.6,
+   "style": "roll"
+  },
+  {
+   "t": 4.35,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.5,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.5,
+   "type": "pass",
+   "from": "a1",
+   "to": "d1",
+   "flight": 0.48
+  },
+  {
+   "t": 6.6,
+   "type": "pass",
+   "from": "d2",
+   "to": "a2",
+   "flight": 0.57,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    13,
+    8.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.69,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    14.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.57,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.72,
+   "type": "pass",
+   "from": "a2",
+   "to": "d2",
+   "flight": 0.46
+  },
+  {
+   "t": 10.79,
+   "type": "pass",
+   "from": "d3",
+   "to": "a3",
+   "flight": 0.58,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 10.89,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.77,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.77,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.92,
+   "type": "pass",
+   "from": "a3",
+   "to": "d3",
+   "flight": 0.46
+  },
+  {
+   "t": 15,
+   "type": "pass",
+   "from": "d4",
+   "to": "a1",
+   "flight": 0.6,
+   "newBall": true,
+   "style": "roll"
+  },
+  {
+   "t": 15.1,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.5,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 17,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    13,
+    13
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.15,
+   "type": "pass",
+   "from": "a1",
+   "to": "d4",
+   "flight": 0.48
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     11,
+     11
+    ],
+    "w": 4,
+    "h": 4,
+    "color": "technical",
+    "label": "Castle"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Castles only fall when the knights stop looking around.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Here comes a ball, so stop it and boot it back over the moat.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.25,
+   "text": "Another one from the side, so quick knights, turn and face it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14.5,
+   "text": "Last one from the other side, send it home and add your point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, anyone can roll next. Too hard, shout a knight's name first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.39
+}

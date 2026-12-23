@@ -1,0 +1,228 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 18
+ },
+ "equipment": [],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9,
+    5.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 6,
+   "start": [
+    9,
+    3.2
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    6.9,
+    11.9
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 5,
+   "start": [
+    12.4,
+    7.9
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5.6,
+    7.9
+   ]
+  },
+  {
+   "id": "a6",
+   "team": "white",
+   "number": 4,
+   "start": [
+    11.1,
+    11.9
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   8.89,
+   5.73
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 0.68
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.05,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.9,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.2,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 0.68
+  },
+  {
+   "t": 4.05,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.4,
+    7.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.2,
+   "type": "pass",
+   "from": "a4",
+   "to": "a5",
+   "flight": 0.68
+  },
+  {
+   "t": 6.05,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.6,
+    7.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.19,
+   "type": "pass",
+   "from": "a5",
+   "to": "a6",
+   "flight": 0.68
+  },
+  {
+   "t": 8.04,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    11.1,
+    11.9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.19,
+   "type": "pass",
+   "from": "a6",
+   "to": "a2",
+   "flight": 0.68
+  },
+  {
+   "t": 10.04,
+   "type": "move",
+   "player": "a6",
+   "to": [
+    9,
+    5.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 11.19,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.68
+  },
+  {
+   "t": 12.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    8.4,
+    9
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 16,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Shy players find their voice when every pass comes with a name.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Say hello and their name, send it over, and follow your pass.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now they say hello to someone else and follow theirs.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Keep the ring going until you've greeted the whole gang.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16,
+   "text": "Too easy, sneak in a second ball. Too hard, stay put after your pass.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.24
+}

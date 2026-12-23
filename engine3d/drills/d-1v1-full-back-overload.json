@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 34,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    32
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    24.5,
+    13
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    26,
+    6.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    12,
+    19.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    23.5,
+    22
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    14,
+    23.5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14,
+    31
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   24.47,
+   13.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    29,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    24,
+    18
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23.4,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.76,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    22.4,
+    19.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.86,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    29.6,
+    24
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.86,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    26.38,
+    22.76
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.86,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15,
+    24.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.26,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    7.4,
+    25
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.56,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    18.6,
+    21.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.66,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    10.93,
+    25.63
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.08,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    23,
+    23
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.19,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.49,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    29,
+    28
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.82,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    32
+   ],
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 11.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every full-back hates being asked two questions at once.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.5,
+   "text": "Your teammate flies round the outside, and the full-back starts to go with them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "That's your moment, so leave them and burst inside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Get your head up and slot it into the far corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Too easy, let the centre-back step across. Too hard, make the full-back follow the runner.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.2
+}

@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13,
+  "length": 13
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    10.6,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    2.4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.4,
+    10.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10.6,
+    10.6
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  },
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.5,
+    4.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    6.5,
+    8.4
+   ]
+  },
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    9.51,
+    10.05
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.6,
+   3.6
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    7.8,
+    6.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    5,
+    7.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    8,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.41,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    7.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.54,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.6,
+    5
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 4.06,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    4.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.12,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7,
+    6.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.16,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.8,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.55,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    4.8,
+    8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.08,
+   "type": "collect",
+   "player": "a1"
+  },
+  {
+   "t": 7.2,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.45,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    7.2,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.44,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.4,
+    5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.54,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6.59,
+    6.06
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.1,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5,
+    6.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.19,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    9.71,
+    10.15
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.19,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    6,
+    6.11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.27,
+   "type": "tackle",
+   "player": "d1",
+   "from": "a1"
+  },
+  {
+   "t": 17.84,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    5,
+    10.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 18.14,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    8.4,
+    8.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 18.24,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    6.45,
+    5.81
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 20.71,
+   "type": "dribble",
+   "player": "d1",
+   "to": [
+    8,
+    5.4
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 23.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Strong shielding uses your whole body, not just your feet.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Grab the ball, and now your partner wants to nick it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.75,
+   "text": "Turn side on, knees bent, and keep your body in the way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.25,
+   "text": "If they get it off you, you're the one trying to win it back.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 23.5,
+   "text": "Too easy, only use your far foot. Too hard, no tackling allowed.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.42
+}

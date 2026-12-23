@@ -1,0 +1,535 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    16,
+    12.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "flag",
+   "at": [
+    6,
+    12.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    22
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    8,
+    22
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    2.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    8,
+    5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    8,
+    2.8
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.14,
+   5.32
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      14,
+      2.91
+     ]
+    },
+    {
+     "t": 5.75,
+     "at": [
+      14,
+      2.91
+     ]
+    },
+    {
+     "t": 7.06,
+     "at": [
+      14,
+      4.31
+     ]
+    },
+    {
+     "t": 11.44,
+     "at": [
+      14,
+      4.31
+     ]
+    },
+    {
+     "t": 12.53,
+     "at": [
+      14,
+      5.51
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      14,
+      5.51
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a3",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8,
+      5.11
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      8,
+      5.11
+     ]
+    },
+    {
+     "t": 3.75,
+     "at": [
+      5.8,
+      10.11
+     ]
+    },
+    {
+     "t": 4,
+     "at": [
+      5.8,
+      10.11
+     ]
+    },
+    {
+     "t": 5.9,
+     "at": [
+      4.6,
+      12.91
+     ]
+    },
+    {
+     "t": 6.15,
+     "at": [
+      4.6,
+      12.91
+     ]
+    },
+    {
+     "t": 7.31,
+     "at": [
+      5.2,
+      14.11
+     ]
+    },
+    {
+     "t": 7.8,
+     "at": [
+      5.2,
+      14.11
+     ]
+    },
+    {
+     "t": 8.55,
+     "at": [
+      6,
+      14.91
+     ]
+    },
+    {
+     "t": 8.56,
+     "at": [
+      6,
+      14.91
+     ]
+    },
+    {
+     "t": 9.67,
+     "at": [
+      8,
+      16.11
+     ]
+    },
+    {
+     "t": 11.44,
+     "at": [
+      8,
+      16.11
+     ]
+    },
+    {
+     "t": 14.13,
+     "at": [
+      11,
+      10.11
+     ]
+    },
+    {
+     "t": 14.38,
+     "at": [
+      11,
+      10.11
+     ]
+    },
+    {
+     "t": 17.35,
+     "at": [
+      14,
+      2.91
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      14,
+      2.91
+     ]
+    }
+   ]
+  },
+  {
+   "carrier": "a4",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      8,
+      2.91
+     ]
+    },
+    {
+     "t": 5.75,
+     "at": [
+      8,
+      2.91
+     ]
+    },
+    {
+     "t": 7.06,
+     "at": [
+      8,
+      4.31
+     ]
+    },
+    {
+     "t": 11.44,
+     "at": [
+      8,
+      4.31
+     ]
+    },
+    {
+     "t": 12.53,
+     "at": [
+      8,
+      5.51
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      8,
+      5.51
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.8,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.2,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.09,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    17.4,
+    12.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.94,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    16.2,
+    14.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    4.6,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.58,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.75,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.75,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    4.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.05,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    14,
+    22
+   ]
+  },
+  {
+   "t": 6.15,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.2,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.2,
+    13
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.8,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    6,
+    14.8
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 8.56,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    8,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.97,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    8,
+    22
+   ]
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8,
+    2.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.44,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8,
+    5.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.66,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    14,
+    2.8
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Turning one way is easy, turning both ways makes you tricky.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Off you go, little touches all the way round your flag.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "First ball in the goal wins it, so get your shot away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Now swap lines, and you're turning the other way.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, move the flags wider. Too hard, walk it in.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.93
+}

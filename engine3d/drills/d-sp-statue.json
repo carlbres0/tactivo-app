@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 44,
+  "length": 22.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    42,
+    21
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    14.5,
+    21
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  -13,
+  -70,
+  42,
+  21
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    42.8,
+    21.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16,
+    7.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.5,
+    9
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    10,
+    5
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    14.5,
+    20.2
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13.4,
+    12.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    10,
+    11.4
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    5.8,
+    7
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    19.5,
+    18.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   41.6,
+   20.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15.2,
+    11.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    8.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    9.6,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.28,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    15,
+    9.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 3.28,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.68,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12.4,
+    10.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.01,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    17.4,
+    11.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 7.78,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    8.4,
+    16
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.03,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    18.6,
+    15.8
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 8.68,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 2.07,
+   "deadBall": true,
+   "flightStyle": "lofted",
+   "loft": 5.25
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14.4,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    11.2,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    6,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.78,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    20.8,
+    17.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 10.92,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    14.5,
+    21
+   ],
+   "header": true,
+   "corner": "right",
+   "outcome": "beaten"
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Doing absolutely nothing can be the hardest job on a corner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 3.25,
+   "text": "The runner brushes right past the statue, shoulder to shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.75,
+   "text": "Their marker is stuck behind, so hang the corner up for the free runner.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Head it back across goal, away from the keeper.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, let the markers swap. Too hard, make them walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.58
+}

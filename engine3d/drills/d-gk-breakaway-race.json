@@ -1,0 +1,274 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 23,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    11,
+    28
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    17,
+    8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    11,
+    25
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   11.05,
+   4.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    13
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    13,
+    18.6
+   ],
+   "flight": 1.47,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 1.42,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 1.52,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5.6,
+    9.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.37,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    15,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.21,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.4,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.5,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    18,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.39,
+   "type": "pass",
+   "from": "gk",
+   "to": "a1",
+   "flight": 1.82,
+   "style": "roll"
+  },
+  {
+   "t": 12.61,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.6,
+    11.4
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 13.86,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    7.4,
+    13
+   ],
+   "flight": 0.89,
+   "flightStyle": "ground"
+  },
+  {
+   "t": 13.96,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    11,
+    24.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 14.13,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    17,
+    11
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 14.92,
+   "type": "collect",
+   "player": "a3"
+  },
+  {
+   "t": 16.7,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    16,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.81,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    8.2,
+    16.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.91,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10,
+    23.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.35,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    11,
+    28
+   ],
+   "outcome": "save"
+  }
+ ],
+ "duration": 25.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Winning a race starts with choosing to run it straight away.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "That one's long, so go now and gather it first.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Short ball this time, and they'll beat you there.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 16.75,
+   "text": "Stay, get set and make them find a way past.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 25.5,
+   "text": "Too easy, add a chasing defender. Too hard, have the passer call it.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 5.59
+}

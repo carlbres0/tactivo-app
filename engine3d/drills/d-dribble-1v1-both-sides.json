@@ -1,0 +1,262 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 19,
+  "length": 19.2
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    11,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    11,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    17
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    17,
+    11
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    8
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2,
+    11
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    9.5,
+    9.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    9.5,
+    7.7
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   9.27,
+   9.23
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.95,
+    6.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.2,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.6,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.77,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.75,
+    1.1
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 2.77,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.9,
+    3.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.78,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.2,
+    4.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.86,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.75,
+    9.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.84,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.5,
+    11.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.52,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.55,
+    12.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.67,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.4,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.67,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8.75,
+    17.9
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.15,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.1,
+    14.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.03,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.8,
+    15.5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 15,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Every one footed dribbler gets found out by Christmas, so this forces both sides now.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "A grid with a gate in each side, attacker against defender.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Beat them through the left gate, reset, then the right. Four rounds each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "Both sides done wins the round, no favourite side. The defender starts a couple of steps off.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 15,
+   "text": "Too easy, the defender starts level with the attacker. Too hard, the defender can intercept but not tackle.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.26
+}

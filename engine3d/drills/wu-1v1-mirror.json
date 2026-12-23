@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 13.6,
+  "length": 16
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    8,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    2
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    8,
+    14
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5.6,
+    14
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.8,
+    5.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.8,
+    10.4
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.96,
+   5.91
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      6.8,
+      10.4
+     ]
+    },
+    {
+     "t": 1.43,
+     "at": [
+      7.4,
+      9.2
+     ]
+    },
+    {
+     "t": 2.85,
+     "at": [
+      6.8,
+      10.4
+     ]
+    },
+    {
+     "t": 4.28,
+     "at": [
+      6.2,
+      9.2
+     ]
+    },
+    {
+     "t": 5.7,
+     "at": [
+      6.8,
+      10.4
+     ]
+    },
+    {
+     "t": 8.07,
+     "at": [
+      6.8,
+      13.4
+     ]
+    },
+    {
+     "t": 9.5,
+     "at": [
+      6.8,
+      13.4
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.4,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    7.4,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 2.33,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.8,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.34,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.8,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.33,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.2,
+    6.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 3.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.2,
+    9.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.32,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.8,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.15,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.8,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6.8,
+    2.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.56,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.8,
+    13.4
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 9.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Mirroring warms the skill. The race warms the intent. Both matter before one against ones.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pairs face each other with a ball each, a few steps apart.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.75,
+   "text": "One leads with a move, step over, drag back, feint, and the partner copies.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "On your call, both drop the mirror and race to dribble through their end gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9.5,
+   "text": "Too easy, one ball between the pair, the partner defends on the call. Too hard, name the move.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.92
+}

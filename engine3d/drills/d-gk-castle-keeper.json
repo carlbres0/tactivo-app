@@ -1,0 +1,314 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 18
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12.4,
+    12.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    7.6,
+    12.6
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    15.6,
+    10.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    13.6,
+    6.8
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    9.4,
+    6.4
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "a5",
+   "team": "white",
+   "number": 5,
+   "start": [
+    4.2,
+    10.6
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    10,
+    12.2
+   ],
+   "role": "keeper"
+  }
+ ],
+ "ball": {
+  "start": [
+   15.27,
+   10.52
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.6,
+    10
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    11.6,
+    11.8
+   ],
+   "flight": 0.53,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 3.13,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 4.58,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.8,
+    9.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.68,
+   "type": "pass",
+   "from": "gk",
+   "to": "a4",
+   "flight": 0.9,
+   "style": "roll"
+  },
+  {
+   "t": 5.78,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    14,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 9.06,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    9.6,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.13,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    8.2,
+    11.8
+   ],
+   "flight": 0.66,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 11.19,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 12.51,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.6,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.61,
+   "type": "pass",
+   "from": "gk",
+   "to": "a2",
+   "flight": 0.99,
+   "style": "roll"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "a5",
+   "to": [
+    4.2,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 13.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    15.4,
+    10.8
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9,
+    6.4
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 17,
+   "type": "move",
+   "player": "gk",
+   "to": [
+    10,
+    12.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.15,
+   "type": "shoot",
+   "player": "a2",
+   "at": [
+    11.6,
+    11.8
+   ],
+   "flight": 0.76,
+   "flightStyle": "ground",
+   "style": "roll"
+  },
+  {
+   "t": 19.31,
+   "type": "collect",
+   "player": "gk"
+  },
+  {
+   "t": 20.54,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    13.4,
+    7
+   ],
+   "gait": "walk"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Kings and queens of the castle never let a ball sneak past.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Here comes one, so scuttle across and give it a big hug.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now roll it to somebody new and get back in your gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Uh oh, another from the other side. Quick, quick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, let friends kick it. Too hard, bring the friends closer.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 3.31
+}

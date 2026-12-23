@@ -1,0 +1,485 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 18,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    11.5,
+    6.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    11.5,
+    8
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    11.5,
+    9.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    11.5,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    11.5,
+    14
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    11.5,
+    17
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    11.5,
+    19.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    6.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    8
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    6.5,
+    9.5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6.5,
+    12
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hurdle",
+   "at": [
+    6.5,
+    14
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.5,
+    17
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "pole",
+   "at": [
+    6.5,
+    19.5
+   ],
+   "yaw": 0
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11.5,
+    4.6
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.5,
+    4.6
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    11.5,
+    2.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    6.5,
+    2.5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    10.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    10.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.5,
+    4.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 4.28,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    15.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.28,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    15.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.85,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    10.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.5,
+    10.7
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.1,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    12.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 7.1,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.81,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    10.4,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.81,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    5.4,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.08,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.08,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    15.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.46,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.5,
+    15.3
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11.5,
+    25
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 12.71,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6.5,
+    25
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 15.04,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.04,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.4,
+    23
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.29,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.29,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.6,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.99,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10.4,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.99,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    5.4,
+    19.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.47,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    14.6,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.47,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    3.4,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.27,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 19.27,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    6.5,
+    21
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 22.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Quick, tidy feet are what you need when a match gets crowded.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "One foot in each hoop, then up and over the hurdles.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Wiggle round the poles without touching them.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Now sprint to the end and jog home on the outside.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 22.5,
+   "text": "Too easy, race the other lane. Too hard, walk the tricky bits.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.37
+}

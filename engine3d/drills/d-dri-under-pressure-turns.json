@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 20,
+  "length": 24
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    17,
+    17.6
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3,
+    17.6
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    13,
+    5.6
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13,
+    3
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    7,
+    5.6
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    7,
+    3
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   13,
+   5.95
+  ]
+ },
+ "balls": [
+  {
+   "carrier": "a2",
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      7,
+      5.7
+     ]
+    },
+    {
+     "t": 0.8,
+     "at": [
+      7,
+      5.7
+     ]
+    },
+    {
+     "t": 1.96,
+     "at": [
+      6,
+      6.3
+     ]
+    },
+    {
+     "t": 5.24,
+     "at": [
+      6,
+      6.3
+     ]
+    },
+    {
+     "t": 6.4,
+     "at": [
+      7,
+      5.7
+     ]
+    },
+    {
+     "t": 13.07,
+     "at": [
+      7,
+      5.7
+     ]
+    },
+    {
+     "t": 17.11,
+     "at": [
+      7,
+      17.7
+     ]
+    },
+    {
+     "t": 18.5,
+     "at": [
+      7,
+      17.7
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    6,
+    6.2
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 1.2,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13,
+    17.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6,
+    3.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.24,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    7,
+    5.6
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 5.54,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    18.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.64,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    16.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.64,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    3
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 6.76,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    15.2,
+    16.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.4,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    14.4,
+    10
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.8,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.2,
+    9.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.64,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    13.6,
+    4.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.07,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    7,
+    17.6
+   ],
+   "gait": "run",
+   "newBall": true
+  },
+  {
+   "t": 13.17,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 13.17,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    10.6,
+    3.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 18.5,
+ "overlays": {
+  "runPaths": "auto",
+  "zones": [
+   {
+    "at": [
+     10,
+     19.6
+    ],
+    "w": 14,
+    "h": 4,
+    "color": "technical",
+    "label": "Turn here"
+   }
+  ]
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Racing is easy until somebody is breathing down your neck.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Get to the strip first, but keep the ball close enough to turn.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5.25,
+   "text": "Turn side on, so the chaser only finds your back and shoulder.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8,
+   "text": "Burst home, and now it's the next pair's turn to race.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 18.5,
+   "text": "Too easy, whistle again for an early turn. Too hard, give a bigger head start.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.12
+}

@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 22,
+  "length": 22
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    12.5,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    4
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    12.5,
+    18
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    9.5,
+    18
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    9.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    12.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    9.5
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    4,
+    12.5
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    16.5,
+    5.5
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5.5,
+    5.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    11,
+    17.2
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   16.27,
+   5.77
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      5.5,
+      5.61
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    11,
+    10.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.27,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.76
+  },
+  {
+   "t": 1.37,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.2,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.4,
+    11.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.9,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    8,
+    10.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.76,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    12.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 4.16,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    2.8,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.35,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    11.2,
+    10.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.6,
+   "type": "pass",
+   "from": "a3",
+   "to": "a2",
+   "flight": 0.76,
+   "newBall": true
+  },
+  {
+   "t": 6.7,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.8,
+    11.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.23,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    14,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.32,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13,
+    12.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.45,
+   "type": "dribble",
+   "player": "a2",
+   "to": [
+    19.2,
+    11
+   ],
+   "gait": "run"
+  }
+ ],
+ "duration": 12.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Touch number one should already know where it's going.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Peek at the defender, then take that touch out of a free gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6,
+   "text": "Next one steps in, and this time trouble's coming from the side.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.5,
+   "text": "So head the opposite way and get out before they arrive.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Too easy, let the defender sprint. Too hard, make them walk.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.8
+}

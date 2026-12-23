@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 28
+ },
+ "equipment": [
+  {
+   "type": "goal",
+   "at": [
+    14,
+    28
+   ],
+   "width": 2,
+   "facing": "s"
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    0
+   ],
+   "width": 2,
+   "facing": "n"
+  }
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.5,
+    4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    23,
+    13
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    5,
+    13
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    14,
+    22
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    16,
+    9.5
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    11.5,
+    12
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    17,
+    14.5
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    13,
+    17
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14.26,
+   5.23
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    21
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.2
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    18,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.5,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    20,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.3,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    16,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.72,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1.2
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    17,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14.5,
+    10
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    19,
+    12
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.82,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    16,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.09,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6,
+    6.5
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 8.35,
+   "type": "pass",
+   "from": "a1",
+   "to": "d2",
+   "flight": 0.5
+  },
+  {
+   "t": 9.02,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    5,
+    12
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.02,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    23,
+    14.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.02,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    14,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.05,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19,
+    8.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.05,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    10,
+    11
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.05,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    14,
+    16
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.38,
+   "type": "pass",
+   "from": "d2",
+   "to": "d3",
+   "flight": 0.96
+  },
+  {
+   "t": 10.48,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    17,
+    6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.58,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17.5,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    12,
+    12.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.79,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    14,
+    6.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.82,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    19.5,
+    8.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 12.66,
+   "type": "pass",
+   "from": "d3",
+   "to": "d1",
+   "flight": 1.11
+  },
+  {
+   "t": 12.76,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    16.5,
+    8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.57,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    11.5,
+    15
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.93,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    17,
+    17
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.94,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    6.5,
+    9
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.75,
+   "type": "pass",
+   "from": "d1",
+   "to": "d4",
+   "flight": 1.27
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    9.5,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.85,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    15,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 17.23,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    12,
+    5
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 20,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Freezing the game shows you things that shouting never will.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 5,
+   "text": "Freeze, and look, one team's spread out wide and the other's tucked in close.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 9,
+   "text": "The ball's been lost, so now the two shapes have to swap over.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 14,
+   "text": "Freeze again, they've both got it right, so that's a goal each.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20,
+   "text": "Too easy, give three seconds to fix the shape. Too hard, count down first.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.6
+}

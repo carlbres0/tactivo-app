@@ -1,0 +1,362 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 32,
+  "length": 23.4
+ },
+ "equipment": [
+  {
+   "type": "flag",
+   "at": [
+    2,
+    22
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "goal",
+   "at": [
+    22,
+    22
+   ],
+   "width": 6.7,
+   "facing": "s"
+  }
+ ],
+ "lines": [
+  2,
+  -38,
+  42,
+  22
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "gold": {
+   "kit": {
+    "primary": "#ffb340"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    1.2,
+    22.4
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    10,
+    14
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    21,
+    6.5
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    26.5,
+    11
+   ]
+  },
+  {
+   "id": "gk",
+   "team": "gold",
+   "number": 1,
+   "start": [
+    22,
+    21
+   ],
+   "role": "keeper"
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    12.8,
+    14
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    15.4,
+    21.2
+   ]
+  },
+  {
+   "id": "d3",
+   "team": "blue",
+   "number": 3,
+   "start": [
+    22,
+    11.5
+   ]
+  },
+  {
+   "id": "d4",
+   "team": "blue",
+   "number": 4,
+   "start": [
+    24,
+    16
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   2.4,
+   21.7
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    26,
+    13
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    16
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.47,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1.01,
+   "deadBall": true
+  },
+  {
+   "t": 1.57,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11,
+    14.8
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5.5,
+    20.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 2.65,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21,
+    9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.81,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    25,
+    17
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    8.4,
+    20.2
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 6.13,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.51
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    22,
+    13.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.23,
+   "type": "move",
+   "player": "d4",
+   "to": [
+    23,
+    19
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.72,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    19,
+    14
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 6.98,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.58,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.23
+  },
+  {
+   "t": 8.68,
+   "type": "move",
+   "player": "d3",
+   "to": [
+    20.8,
+    16.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.68,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    11.6,
+    17.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.68,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    13.4,
+    20.9
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.21,
+   "type": "shoot",
+   "player": "a3",
+   "at": [
+    22,
+    22
+   ],
+   "firstTime": true,
+   "corner": "right",
+   "outcome": "beaten"
+  },
+  {
+   "t": 9.98,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    25,
+    18.6
+   ],
+   "gait": "jog"
+  }
+ ],
+ "duration": 12.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Small teams score more from two quick passes than one big kick.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Roll it short and set off straight away for the goal line.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.25,
+   "text": "Your helper waits, then slides it back into your run.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 6.75,
+   "text": "Look up, cut it back low and let the finisher hit it.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 12.5,
+   "text": "Too easy, let the helper choose to shoot. Too hard, walk the closest defender.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.39
+}

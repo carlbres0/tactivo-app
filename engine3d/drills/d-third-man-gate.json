@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 28,
+  "length": 32
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    23,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    18,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    10,
+    19
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    5,
+    19
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    14,
+    32
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    14,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    23,
+    12
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    13.4,
+    17
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    12.5,
+    25
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   14,
+   5.35
+  ]
+ },
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    22,
+    14
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 1
+  },
+  {
+   "t": 2.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 1,
+   "firstTime": true
+  },
+  {
+   "t": 2.3,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    13.6,
+    16.34
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 2.6,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    21.2,
+    17.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 3.37,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    7.5,
+    21
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 4.98,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    20.4,
+    21.6
+   ],
+   "gait": "sprint"
+  },
+  {
+   "t": 5.38,
+   "type": "pass",
+   "from": "a1",
+   "to": "a3",
+   "flight": 1.78
+  },
+  {
+   "t": 5.48,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    16.5,
+    27.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 7.33,
+   "type": "move",
+   "player": "a4",
+   "to": [
+    9,
+    27.5
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 8.03,
+   "type": "dribble",
+   "player": "a3",
+   "to": [
+    19.5,
+    25.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    17.67,
+    26.72
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.13,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    15,
+    22
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 10.65,
+   "type": "pass",
+   "from": "a3",
+   "to": "a4",
+   "flight": 1.07
+  },
+  {
+   "t": 10.74,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    15.5,
+    27
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.12,
+   "type": "shoot",
+   "player": "a4",
+   "at": [
+    14,
+    32
+   ],
+   "firstTime": true
+  }
+ ],
+ "duration": 13.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "The player who scores this one is the player the defender forgot about.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Play in to the striker, who sets it straight back with one touch.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "The wide runner has already gone, so the next pass meets them through the gate.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.25,
+   "text": "The covering defender comes over, so roll it across for the far runner to finish.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 13.5,
+   "text": "Too easy, play the pass through the gate first time. Too hard, take the covering defender out.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.69
+}

@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 9.99,
+  "length": 14
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    7.13,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    6.04,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    3.95,
+    7
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.86,
+    7
+   ]
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    6.59,
+    3.59
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    6.59,
+    10.41
+   ]
+  },
+  {
+   "id": "a3",
+   "team": "white",
+   "number": 3,
+   "start": [
+    3.41,
+    3.59
+   ]
+  },
+  {
+   "id": "a4",
+   "team": "white",
+   "number": 4,
+   "start": [
+    3.41,
+    10.41
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   6.59,
+   3.94
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.41,
+      10.41
+     ]
+    },
+    {
+     "t": 1.61,
+     "at": [
+      3.41,
+      10.41
+     ]
+    },
+    {
+     "t": 2.99,
+     "at": [
+      3.41,
+      3.59
+     ]
+    },
+    {
+     "t": 4.6,
+     "at": [
+      3.41,
+      3.59
+     ]
+    },
+    {
+     "t": 5.98,
+     "at": [
+      3.41,
+      10.41
+     ]
+    },
+    {
+     "t": 11.5,
+     "at": [
+      3.41,
+      10.41
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.68
+  },
+  {
+   "t": 3.2,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.68
+  },
+  {
+   "t": 5.19,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.68
+  },
+  {
+   "t": 6.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    5,
+    3.2
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 6.8,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    5,
+    3.98
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    3.41,
+    3.59
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.34,
+   "type": "move",
+   "player": "a3",
+   "to": [
+    6.59,
+    3.59
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 8.34,
+   "type": "pass",
+   "from": "a2",
+   "to": "a3",
+   "flight": 1.42
+  }
+ ],
+ "duration": 11.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Points turn a passing line into a game. The score keeps the fiftieth pass honest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.5,
+   "text": "Pairs, a gate between them. Every clean pass through the gate is a point.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.25,
+   "text": "Receive on the back foot, play with a different surface each round.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 10.75,
+   "text": "On your call, pairs rotate one gate to a new partner. Last two rounds, beat your best.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.5,
+   "text": "Too easy, one touch and a narrower gate. Too hard, wider gate, stop it before returning.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 1.46
+}

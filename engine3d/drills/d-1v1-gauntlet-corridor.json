@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 30
+ },
+ "equipment": [
+  {
+   "type": "cone",
+   "at": [
+    13.5,
+    16
+   ]
+  },
+  {
+   "type": "cone",
+   "at": [
+    2.5,
+    16
+   ]
+  },
+  {
+   "type": "goal",
+   "at": [
+    8,
+    30
+   ],
+   "width": 2,
+   "facing": "s"
+  }
+ ],
+ "teams": {
+  "coach": {
+   "kit": {
+    "primary": "#23272E"
+   }
+  },
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  },
+  "blue": {
+   "kit": {
+    "primary": "#7aa2ff"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "n1",
+   "team": "coach",
+   "number": 1,
+   "start": [
+    3.5,
+    4
+   ]
+  },
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    10,
+    3.5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    12.5,
+    3.5
+   ]
+  },
+  {
+   "id": "d1",
+   "team": "blue",
+   "number": 1,
+   "start": [
+    8,
+    10.4
+   ]
+  },
+  {
+   "id": "d2",
+   "team": "blue",
+   "number": 2,
+   "start": [
+    8,
+    22.5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   3.85,
+   3.97
+  ]
+ },
+ "balls": [
+  {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.8,
+      5.2
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t": 0.8,
+   "type": "move",
+   "player": "a1",
+   "to": [
+    9,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 1.95,
+   "type": "pass",
+   "from": "n1",
+   "to": "a1",
+   "flight": 0.57
+  },
+  {
+   "t": 3.39,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10.2,
+    8.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 3.49,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    9.6,
+    11
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 5.13,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.2,
+    11.2
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.23,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8.2,
+    11.8
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 5.23,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.4,
+    22
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 7.21,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    5.8,
+    15
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.08,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    6,
+    18.6
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    6.2,
+    21.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 9.18,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    13.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 11.28,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    11,
+    22.4
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 11.38,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.8,
+    22.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 13.48,
+   "type": "dribble",
+   "player": "a1",
+   "to": [
+    10,
+    26
+   ],
+   "gait": "run"
+  },
+  {
+   "t": 15.32,
+   "type": "shoot",
+   "player": "a1",
+   "at": [
+    8,
+    30
+   ]
+  },
+  {
+   "t": 15.42,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    7.5,
+    24
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 15.46,
+   "type": "move",
+   "player": "n1",
+   "to": [
+    3.05,
+    4.77
+   ],
+   "gait": "walk"
+  },
+  {
+   "t": 16.74,
+   "type": "move",
+   "player": "d1",
+   "to": [
+    8,
+    10.4
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.74,
+   "type": "move",
+   "player": "a2",
+   "to": [
+    9.4,
+    5.6
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 16.87,
+   "type": "move",
+   "player": "d2",
+   "to": [
+    8,
+    22.5
+   ],
+   "gait": "jog"
+  },
+  {
+   "t": 18.43,
+   "type": "pass",
+   "from": "n1",
+   "to": "a2",
+   "flight": 0.64,
+   "newBall": true
+  }
+ ],
+ "duration": 20.5,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Momentum is the prize for getting past the first one.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.75,
+   "text": "Take it towards one side, then fly past on the other.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 8.75,
+   "text": "Keep that speed going and push the ball well ahead of you.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11.25,
+   "text": "Get round the second one and tuck it into the goal.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 20.5,
+   "text": "Too easy, let the first defender chase back. Too hard, keep defenders moving sideways only.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 2.5
+}

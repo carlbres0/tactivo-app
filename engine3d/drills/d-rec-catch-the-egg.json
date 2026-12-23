@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "pitch": {
+  "width": 16,
+  "length": 10
+ },
+ "equipment": [
+  {
+   "type": "hoop",
+   "at": [
+    10.3,
+    5
+   ],
+   "yaw": 0
+  },
+  {
+   "type": "hoop",
+   "at": [
+    5.7,
+    5
+   ],
+   "yaw": 0
+  }
+ ],
+ "teams": {
+  "white": {
+   "kit": {
+    "primary": "#FFFFFF"
+   }
+  }
+ },
+ "players": [
+  {
+   "id": "a1",
+   "team": "white",
+   "number": 1,
+   "start": [
+    11,
+    5
+   ]
+  },
+  {
+   "id": "a2",
+   "team": "white",
+   "number": 2,
+   "start": [
+    5,
+    5
+   ]
+  }
+ ],
+ "ball": {
+  "start": [
+   10.65,
+   5
+  ]
+ },
+ "events": [
+  {
+   "t": 1.2,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.6
+  },
+  {
+   "t": 3.77,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.6
+  },
+  {
+   "t": 6.33,
+   "type": "pass",
+   "from": "a1",
+   "to": "a2",
+   "flight": 0.6
+  },
+  {
+   "t": 8.9,
+   "type": "pass",
+   "from": "a2",
+   "to": "a1",
+   "flight": 0.6
+  }
+ ],
+ "duration": 11,
+ "overlays": {
+  "runPaths": "auto"
+ },
+ "narration": [
+  {
+   "t": 0,
+   "text": "Squashy feet are what keep this little egg in one piece.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 2.25,
+   "text": "Side of your foot, roll it gently and stop it soft.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 4.75,
+   "text": "Now roll it back, nice and slow, to your partner's nest.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 7.25,
+   "text": "Count every safe egg out loud and beat your best.",
+   "hold": 2.5,
+   "beat": "take"
+  },
+  {
+   "t": 11,
+   "text": "Too easy, take a big step back. Too hard, stop it with your hands.",
+   "hold": 2.5,
+   "beat": "take"
+  }
+ ],
+ "closest": 4.78
+}
