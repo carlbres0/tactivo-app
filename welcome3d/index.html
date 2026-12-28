@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tactivo — welcome</title>
+  <!-- The coach is filmed, the way a game's trailer is and the game itself is
+       not (Carl, 2026-12-27): tools/coach/film/README.md. The entrance is the
+       first thing on the wire and the first thing on screen; nothing here is
+       preloaded beside it, or it shares the line and starts seconds later. -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b0f10; overflow: hidden; }
+    body { position: relative; }   /* cuts off what hangs out of the page. Without it the page counts as taller than its window, and Android flashes a scroll bar */
+    /* Levitation: two slow swings that never fall into step, one up and down,
+       one a lean. The page does it and not the film, so it is as smooth as the
+       screen, costs no bytes, and goes on while a film waits. */
+    #lift, #lean, #edge, video, img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }   /* not `inset`: phones of 2020 do not know it */
+    #lift, #lean { will-change: transform; }
+    #lift { animation: lift 2.9s cubic-bezier(.37, 0, .63, 1) -1.45s infinite alternate; }
+    #lean { animation: lean 4.1s cubic-bezier(.37, 0, .63, 1) -2.05s infinite alternate; transform-origin: 50% 62%; }
+    @keyframes lift { from { transform: translateY(1.6%); } to { transform: translateY(-1.6%); } }
+    @keyframes lean { from { transform: rotate(-.55deg); } to { transform: rotate(.55deg); } }
+    /* The films are 6:5. A band on a phone is narrower, so `cover` matches
+       heights and only dark is cut off at the sides; in a wider one the whole
+       film is shown, and its rim has already faded into the page's ink.
+       No background: a film that has no picture yet lets the last one through. */
+    video, img { object-fit: cover; }
+    @media (min-aspect-ratio: 6/5) { video, img { object-fit: contain; } }
+    /* The dark that comes back out of an H.264 film is never quite the page's
+       ink, and the film showed as a faint box. This brings it back to the ink:
+       a browser and an iPhone get 10,15,14 out of all three films, and with
+       this on top 11,15,16. Films made again (tools/coach/film/finish.py,
+       VEIL) have to be measured again, on a page wider than the film. */
+    #lean::after { content: ""; position: absolute; z-index: 99999; height: 100%; aspect-ratio: 6/5; left: 50%; transform: translateX(-50%); background: rgba(60, 10, 110, .02); }
+    #lean:has(img)::after { background: rgba(60, 64, 163, .02); }   /* the picture that stands in for a refused film gives back 10,14,13 */
+    /* iOS can refuse to start a film whatever the page and the WebView ask for
+       (Low Power Mode is the common one) and then paints its own play glyph
+       over it, which Carl saw on TestFlight build 14. main.ts puts a picture
+       up instead, but WebKit is quicker with the glyph, so it is taken out of
+       the element here as well. These films are never meant to be touched. */
+    video::-webkit-media-controls,
+    video::-webkit-media-controls-start-playback-button,
+    video::-webkit-media-controls-overlay-play-button,
+    video::-webkit-media-controls-panel { display: none !important; -webkit-appearance: none; }
+    /* Specks of lime hanging in the light, the nearer ones quicker. */
+    .specks { position: absolute; top: 0; left: 0; right: 0; bottom: -420px; animation: up 60s linear infinite; background-size: 300px 420px; background-image:
+      radial-gradient(circle at 14% 11%, rgba(200,243,35,.42) .4px, transparent 1.3px), radial-gradient(circle at 71% 27%, rgba(200,243,35,.30) .4px, transparent 1.2px),
+      radial-gradient(circle at 38% 46%, rgba(200,243,35,.36) .4px, transparent 1.2px), radial-gradient(circle at 90% 62%, rgba(200,243,35,.40) .4px, transparent 1.3px),
+      radial-gradient(circle at 8% 78%, rgba(200,243,35,.30) .4px, transparent 1.2px), radial-gradient(circle at 57% 91%, rgba(200,243,35,.38) .4px, transparent 1.3px); }
+    .specks.near { animation-duration: 34s; background-size: 390px 420px; background-image:
+      radial-gradient(circle at 6% 33%, rgba(200,243,35,.55) .7px, transparent 2.1px), radial-gradient(circle at 88% 14%, rgba(200,243,35,.45) .6px, transparent 1.9px),
+      radial-gradient(circle at 80% 81%, rgba(200,243,35,.50) .7px, transparent 2.3px); }
+    @keyframes up { to { transform: translateY(-420px); } }
+    /* The page's own ink laid back over the rim of the picture: the coach drops
+       in through the top of it, and on the narrowest phones the corners of the
+       rock come close to its sides, where they used to stop dead on a hard
+       line (Carl, on a phone, 2026-09-04). vmin, not px: the fade stays the
+       same share of the short side on a phone and on a desktop. */
+    #edge { box-shadow: inset 0 0 5vmin 1vmin #0b0f10; }
+    @media (prefers-reduced-motion: reduce) { #lift, #lean, .specks { animation: none; } }
+  </style>
+  <script type="module" crossorigin src="./assets/welcome-Cmk26wVD.js"></script>
+</head>
+<body>
+  <!-- muted + playsinline + autoplay is the combination iOS Safari requires to
+       start without a tap; without `muted` it is blocked outright, and without
+       `playsinline` it goes fullscreen. There is no audio track to mute.
+       The poster is one see-through dot: Android puts up its own otherwise, a
+       play button on grey, until the film has its first frame. -->
+  <div id="lift"><div id="lean"><video id="intro" autoplay muted playsinline preload="auto" src="./assets/intro.mp4" poster="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></video></div></div>
+  <div class="specks"></div>
+  <div class="specks near"></div>
+  <div id="edge"></div>
+</body>
+</html>
